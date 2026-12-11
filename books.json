@@ -4,6 +4,27 @@
     "title":"어린 왕자",
     "author":"앙투안 드 생텍쥐페리",
     "category":"소설",
-    "coverUrl":"https://raw.githubusercontent.com/chaehyun66/bookshelf/main/cover/bookcover.jpeg"
+    "coverUrl":"https://raw.githubusercontent.com/chaehyun66/bookshelf/main/littleprince.jpeg"
+  },
+  {
+    "id":2,
+    "title":"아몬드",
+    "author":"손원평",
+    "category":"청소년",
+    "coverUrl":"https://raw.githubusercontent.com/chaehyun66/bookshelf/main/almond.jpeg"
+  },
+  {
+    "id":3,
+    "title":"이기적 유전자",
+    "author":"리처드 도킨스",
+    "category":"과학",
+    "coverUrl":"https://raw.githubusercontent.com/chaehyun66/bookshelf/main/selfishgene.jpeg"
+  },
+  {
+    "id":4,
+    "title":"싯다르타",
+    "author":"헤르만 헤세",
+    "category":"소설",
+    "coverUrl":"https://raw.githubusercontent.com/chaehyun66/bookshelf/main/siddhartha.jpeg"
   }
 ]
